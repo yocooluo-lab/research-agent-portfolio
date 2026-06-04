@@ -4,7 +4,7 @@
 
 ## Demo 体验
 
-👉 **[点击体验落地页](https://2931024eca644aea96a1d4859f5902ab.tc-nanjing.share.codebuddy.woa.com)**
+👉 **[点击体验落地页](https://yocooluo-lab.github.io/research-agent-portfolio/index.html)**
 
 不需要安装任何东西，打开链接即可查看完整产品功能和交互演示。
 
